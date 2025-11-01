@@ -1,0 +1,36 @@
+# ==============================
+# Java / Maven / IntelliJ project
+# ==============================
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Kotlin (если вдруг появится)
+.kotlin/
+
+# NetBeans / Eclipse leftovers
+.classpath
+.project
+.settings/
+.nb-gradle/
+build/
